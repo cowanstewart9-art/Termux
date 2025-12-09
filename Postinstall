@@ -1,0 +1,10 @@
+pkg install post install 
+pkg update && pkg upgrade apt update && apt upgrade
+pkg install sudo
+pkg install root-repo
+pkg install x11-repo
+pkg install science-repo
+pkg install micro-repo
+
+
+apkg install python
